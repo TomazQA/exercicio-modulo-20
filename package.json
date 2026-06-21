@@ -1,0 +1,15 @@
+{
+  "name": "exercicio-modulo20",
+  "version": "1.0.0",
+  "main": "indice.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
